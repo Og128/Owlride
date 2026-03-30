@@ -1,0 +1,7 @@
+{
+  "name": "Owlride",
+  "description": "A fun-first travel itinerary calculator that prioritizes scenic detours and curvy roads over highway efficiency.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
